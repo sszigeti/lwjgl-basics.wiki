@@ -1,1 +1,0 @@
-To clone a wiki do I need to create the wiki on my cloned repo firts?
